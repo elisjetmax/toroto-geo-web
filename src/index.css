@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.leaflet-popup-content-wrapper {
+  background: #1f2937;
+  color: #f9fafb;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  border: 1px solid #374151;
+}
+.leaflet-popup-tip {
+  background: #1f2937;
+}
+.leaflet-popup-close-button {
+  color: #9ca3af !important;
+}
+.leaflet-container {
+  background: #111827;
+}
+
+/* Force dark text colors inside Leaflet popups */
+.leaflet-popup-content .text-gray-100 { color: #f3f4f6 !important; }
+.leaflet-popup-content .text-gray-300 { color: #d1d5db !important; }
+.leaflet-popup-content .text-gray-400 { color: #9ca3af !important; }
+.leaflet-popup-content .text-emerald-400 { color: #34d399 !important; }
+.leaflet-popup-content .bg-gray-700 { background-color: #374151 !important; }
+.leaflet-popup-content .text-xs { font-size: 0.75rem; line-height: 1rem; }
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateX(-50%) translateY(4px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+.animate-fade-in { animation: fade-in 0.15s ease-out both; }
